@@ -2,17 +2,19 @@ package com.psii.appfiliacao.model;
 
 import java.time.LocalDate;
 
+import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 
+@Entity
 public class Filiacao {
-
-@Id
-@GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
     private LocalDate nascimento;
     private String nome;
 
@@ -24,6 +26,7 @@ public class Filiacao {
     @JoinColumn(name = "pai_id")
     private Pai pai;
 
+    //getters e setters
     public Long getId() {
         return id;
     }
@@ -64,5 +67,4 @@ public class Filiacao {
         this.pai = pai;
     }
 
-    
 }

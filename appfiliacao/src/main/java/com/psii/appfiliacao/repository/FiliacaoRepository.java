@@ -6,8 +6,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import com.psii.appfiliacao.model.Filiacao;
 
-
-public interface FiliacaoRepository  extends JpaRepository<Filiacao, Long> {
-List<Filiacao> findByMaeId (long MaeId);
-List<Filiacao> findByPaiId (long PaiId);
+public interface FiliacaoRepository extends JpaRepository<Filiacao, Long> {
+    List<Filiacao> findBymaeId(Long maeId);
+    List<Filiacao> findBypaiId(Long paiId);
 }
