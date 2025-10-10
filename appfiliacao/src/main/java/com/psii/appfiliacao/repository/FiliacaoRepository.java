@@ -1,5 +1,13 @@
 package com.psii.appfiliacao.repository;
 
-public interface FiliacaoRepository {
+import java.util.List;
 
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.psii.appfiliacao.model.Filiacao;
+
+
+public interface FiliacaoRepository  extends JpaRepository<Filiacao, Long> {
+List<Filiacao> findByMaeId (long MaeId);
+List<Filiacao> findByPaiId (long PaiId);
 }
